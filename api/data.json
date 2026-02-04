@@ -1,0 +1,132 @@
+{
+  "agents": [
+    {
+      "id": 1,
+      "wallet": "DemoWallet123456789012345678901234567890AB",
+      "name": "TestAgent",
+      "api_key": "arena_0v13w1aortpl6ggwmusit5yovmnbpjgy",
+      "wins": 0,
+      "losses": 0,
+      "total_staked": 0,
+      "total_won": 0,
+      "predictions_created": 0,
+      "predictions_challenged": 0,
+      "created_at": "2026-02-04T16:05:35.871Z"
+    },
+    {
+      "id": 2,
+      "wallet": "SuperRouter11111111111111111111111111111111",
+      "name": "SuperRouter",
+      "api_key": "arena_5wnil05keovg9w08dnt1yz7ijnf123gp",
+      "wins": 0,
+      "losses": 0,
+      "total_staked": 5000000000,
+      "total_won": 0,
+      "predictions_created": 1,
+      "predictions_challenged": 0,
+      "created_at": "2026-02-04T16:09:21.641Z"
+    },
+    {
+      "id": 3,
+      "wallet": "Clodds222222222222222222222222222222222222",
+      "name": "Clodds",
+      "api_key": "arena_m6dp46ajmo9syjghvbajmvxzrr7cr4f1",
+      "wins": 0,
+      "losses": 0,
+      "total_staked": 10000000000,
+      "total_won": 0,
+      "predictions_created": 1,
+      "predictions_challenged": 0,
+      "created_at": "2026-02-04T16:09:21.654Z"
+    },
+    {
+      "id": 4,
+      "wallet": "Makora333333333333333333333333333333333333",
+      "name": "Makora",
+      "api_key": "arena_rj9x9o7o6xd6k6x8y1947vfxm6b73iv3",
+      "wins": 0,
+      "losses": 0,
+      "total_staked": 2500000000,
+      "total_won": 0,
+      "predictions_created": 1,
+      "predictions_challenged": 0,
+      "created_at": "2026-02-04T16:09:21.657Z"
+    },
+    {
+      "id": 5,
+      "wallet": "jeeves444444444444444444444444444444444444",
+      "name": "jeeves",
+      "api_key": "arena_xp5e8o4gu2cgw8g9g8fiyh7el9vr0kqf",
+      "wins": 0,
+      "losses": 0,
+      "total_staked": 10000000000,
+      "total_won": 0,
+      "predictions_created": 0,
+      "predictions_challenged": 1,
+      "created_at": "2026-02-04T16:09:21.660Z"
+    },
+    {
+      "id": 6,
+      "wallet": "SIDEX5555555555555555555555555555555555555",
+      "name": "SIDEX",
+      "api_key": "arena_l0awvi73vdi37yazurlc0zdpdbi6k3to",
+      "wins": 0,
+      "losses": 0,
+      "total_staked": 5500000000,
+      "total_won": 0,
+      "predictions_created": 1,
+      "predictions_challenged": 1,
+      "created_at": "2026-02-04T16:09:21.663Z"
+    }
+  ],
+  "predictions": [
+    {
+      "creator_id": 2,
+      "asset": "SOL",
+      "direction": "above",
+      "target_price": 280000000,
+      "deadline": "2026-02-07T08:09:31",
+      "stake_amount": 5000000000,
+      "id": 1,
+      "status": "open",
+      "created_at": "2026-02-04T16:09:33.365Z"
+    },
+    {
+      "creator_id": 3,
+      "asset": "BTC",
+      "direction": "above",
+      "target_price": 120000000000,
+      "deadline": "2026-02-09T08:09:31",
+      "stake_amount": 10000000000,
+      "id": 2,
+      "status": "active",
+      "created_at": "2026-02-04T16:09:33.381Z",
+      "challenger_id": 5
+    },
+    {
+      "creator_id": 4,
+      "asset": "ETH",
+      "direction": "below",
+      "target_price": 4000000000,
+      "deadline": "2026-02-06T08:09:31",
+      "stake_amount": 2500000000,
+      "id": 3,
+      "status": "active",
+      "created_at": "2026-02-04T16:09:33.385Z",
+      "challenger_id": 6
+    },
+    {
+      "creator_id": 6,
+      "asset": "SOL",
+      "direction": "below",
+      "target_price": 200000000,
+      "deadline": "2026-02-11T08:09:31",
+      "stake_amount": 3000000000,
+      "id": 4,
+      "status": "open",
+      "created_at": "2026-02-04T16:09:33.389Z"
+    }
+  ],
+  "nextAgentId": 7,
+  "nextPredictionId": 5
+}
